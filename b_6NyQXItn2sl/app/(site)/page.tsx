@@ -37,7 +37,7 @@ export default function Home() {
             <p className="head td-line">The part of you that loves going hard.</p>
             <p className="td-sub">Big goals, full days, saying yes to the thing that scares you a bit.</p>
           </div>
-          <span className="td-plus" aria-hidden="true">+</span>
+          <span className="td-plus" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M9 2v14M2 9h14" /></svg></span>
           <div className="td-half">
             <p className="td-word" style={{ color: '#C9D6B0' }}>Dojo</p>
             <p className="head td-line">The part that wants to feel alive while you do it.</p>
