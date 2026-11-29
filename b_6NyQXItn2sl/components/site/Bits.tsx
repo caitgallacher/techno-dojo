@@ -27,13 +27,9 @@ export function BuddyHero() {
     <>
       <span aria-live="polite" style={{ display: 'block', background: 'var(--card)', color: 'var(--ink)', padding: '12px 22px', borderRadius: 20, fontSize: 17, boxShadow: '0 2px 10px rgba(0,0,0,.07)', marginBottom: 4 }}>{line}</span>
       <img className="breathe" src={`/art/${file}.webp`} alt={alt} width={290} height={290} style={{ width: 'min(290px, 70vw)', height: 'auto' }} />
-      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2, marginTop: 2 }}>
-        <button type="button" onClick={() => setI(i + 1)} style={{ height: 36, padding: '0 14px', borderRadius: 999, border: '1px solid var(--line)', background: 'transparent', color: 'var(--ink)', font: 'inherit', fontSize: 14, fontWeight: 500, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5" /></svg>
-          Swap buddy
-        </button>
-        <span style={{ fontSize: 12 }} className="quiet">You&apos;ll pick your own in the app.</span>
-      </div>
+      <button type="button" onClick={() => setI(i + 1)} aria-label="Swap buddy" title="Swap buddy" style={{ width: 36, height: 36, marginTop: 2, borderRadius: 999, border: '1px solid var(--line)', background: 'transparent', color: 'var(--ink)', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5" /></svg>
+      </button>
     </>
   )
 }

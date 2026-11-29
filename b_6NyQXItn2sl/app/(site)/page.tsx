@@ -24,13 +24,10 @@ export default function Home() {
     <>
       <section className="wrap" style={{ padding: '48px 32px 88px', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
         <BuddyHero />
-        <p className="eyebrow" style={{ marginTop: 22 }}>Breathwork and meditation, by Cait</p>
-        <h1 className="h1" style={{ marginTop: 12 }}>Go hard. Stay whole.</h1>
+        <h1 className="h1" style={{ marginTop: 26 }}>Go hard. Stay whole.</h1>
         <p className="head" style={{ marginTop: 18, fontWeight: 500, fontSize: 'clamp(21px, 2.6vw, 26px)', letterSpacing: '-0.015em' }}>For the joy of being alive on any given Tuesday.</p>
-        <p className="quiet" style={{ marginTop: 16, maxWidth: 540 }}>Free guided breathwork and meditations, recorded by me. For big days, ordinary days and everything in between.</p>
         <TryButton style={{ marginTop: 30, height: 58, padding: '0 34px', fontSize: 18 }} />
-        <p className="small quiet" style={{ marginTop: 12 }}>No sign-up. Just press play.</p>
-        <Link className="ul" href="/library" style={{ marginTop: 14, fontSize: 16, fontWeight: 500 }}>Or browse the free library</Link>
+        <p className="small quiet" style={{ marginTop: 12 }}>7 minutes of breathwork. Free, no sign-up.</p>
       </section>
 
       <section aria-label="What Techno Dojo means" className="wrap" style={{ paddingBottom: 96 }}>
