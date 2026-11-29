@@ -5,10 +5,10 @@ import { Faq } from '@/components/site/Faq'
 import { AppProgress, Stripe, WipBadge } from '@/components/site/AppProgress'
 
 const LIB = [
-  ['Sessions', 'in-between', 'var(--sage)', 'sessions', 'The longer ones. Each trains one thing: coming back to now, listening to your body, or choosing how you respond.'],
-  ['Daily Dojo', 'morning-light', 'var(--peach)', 'daily-dojo', 'A short one for every weekday morning, Monday to Friday. Six to eight minutes. Pairs well with your first coffee.'],
-  ['Rituals', 'showing-up', 'var(--goldsoft)', 'rituals', 'For the moments with a bit of weight to them. A new month, halfway through the year, a day for the people you love. More as life keeps happening.'],
-  ['30-Day Breathwork', 'nose', 'var(--sand)', '30-day-breathwork', "Thirty days, under ten minutes each. Start with the basics, build up, and by the end you're leading yourself."],
+  ['Sessions', 'in-between', 'var(--sage)', 'sessions', 'Longer guided meditations, one skill each.'],
+  ['Daily Dojo', 'morning-light', 'var(--peach)', 'daily-dojo', 'A short meditation for every weekday morning.'],
+  ['Rituals', 'showing-up', 'var(--goldsoft)', 'rituals', 'Meditations for the bigger moments in life.'],
+  ['30-Day Breathwork', 'nose', 'var(--sand)', '30-day-breathwork', 'A month of short daily breathwork.'],
 ]
 
 const FAQ = [
