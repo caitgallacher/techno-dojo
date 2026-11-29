@@ -354,3 +354,13 @@ html { background: var(--bg); }
 .td .prose ul { list-style: disc; }
 .td .prose ol { list-style: decimal; }
 .td .prose li::marker { color: var(--accent); }
+
+/* Techno + Dojo pair */
+.td .td-pair{background:#171411;color:#F2EDE4;border:1px solid var(--line);border-radius:28px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch}
+.td .td-half{padding:36px 36px 30px;display:flex;flex-direction:column;gap:10px}
+.td .td-word{font-family:var(--f-head);font-weight:600;font-size:clamp(40px,5vw,56px);line-height:1;letter-spacing:-0.02em}
+.td .td-line{font-size:24px;line-height:1.2;margin-top:6px}
+.td .td-sub{font-size:17px;opacity:.8}
+.td .td-plus{align-self:center;width:44px;height:44px;border-radius:999px;border:1px solid rgba(242,237,228,.25);display:flex;align-items:center;justify-content:center;font-family:var(--f-head);font-size:24px;color:#F2EDE4}
+.td .td-both{grid-column:1/-1;border-top:1px solid rgba(242,237,228,.15);padding:20px 36px 24px;text-align:center;font-weight:500;font-size:20px}
+@media (max-width:640px){.td .td-pair{grid-template-columns:minmax(0,1fr)}.td .td-half{padding:28px 24px 22px}.td .td-plus{justify-self:center;margin:-4px 0}.td .td-both{padding:18px 24px 22px}}

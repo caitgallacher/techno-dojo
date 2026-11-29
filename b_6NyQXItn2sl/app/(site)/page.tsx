@@ -31,19 +31,20 @@ export default function Home() {
       </section>
 
       <section aria-label="What Techno Dojo means" className="wrap" style={{ paddingBottom: 96 }}>
-        <div className="g2" style={{ gap: 16 }}>
-          <div style={{ background: '#171411', color: '#F2EDE4', borderRadius: 28, padding: 30, display: 'flex', flexDirection: 'column', gap: 10, border: '1px solid var(--line)' }}>
-            <p className="eyebrow" style={{ color: '#F7E3B8' }}>Techno</p>
-            <p className="head" style={{ fontSize: 30, lineHeight: 1.15 }}>The part of you that loves going hard.</p>
-            <p style={{ fontSize: 17, opacity: 0.85 }}>Big goals, full days, saying yes to the thing that scares you a bit.</p>
+        <div className="td-pair">
+          <div className="td-half">
+            <p className="td-word" style={{ color: '#D4A85C' }}>Techno</p>
+            <p className="head td-line">The part of you that loves going hard.</p>
+            <p className="td-sub">Big goals, full days, saying yes to the thing that scares you a bit.</p>
           </div>
-          <div style={{ background: 'var(--sage)', borderRadius: 28, padding: 30, display: 'flex', flexDirection: 'column', gap: 10 }}>
-            <p className="eyebrow">Dojo</p>
-            <p className="head" style={{ fontSize: 30, lineHeight: 1.15 }}>The part that wants to feel alive while you do it.</p>
-            <p style={{ fontSize: 17 }}>Joy, play, the people around you, and actually being there for your own life.</p>
+          <span className="td-plus" aria-hidden="true">+</span>
+          <div className="td-half">
+            <p className="td-word" style={{ color: '#C9D6B0' }}>Dojo</p>
+            <p className="head td-line">The part that wants to feel alive while you do it.</p>
+            <p className="td-sub">Joy, play, the people around you, and actually being there for your own life.</p>
           </div>
+          <p className="head td-both">You don&apos;t have to pick one. (I tried. It didn&apos;t work.)</p>
         </div>
-        <p className="head center" style={{ marginTop: 20, fontWeight: 500, fontSize: 20 }}>You don&apos;t have to pick one. (I tried. It didn&apos;t work.)</p>
       </section>
 
       <section className="wrap sec">
