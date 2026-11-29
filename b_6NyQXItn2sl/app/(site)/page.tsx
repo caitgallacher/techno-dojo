@@ -97,8 +97,8 @@ export default function Home() {
             <Link className="ul" href="/app" style={{ fontWeight: 500, fontSize: 16 }}>Peek at how it works</Link>
           </div>
           <AppProgress />
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px 24px', alignItems: 'center' }}>
-            <p className="head" style={{ fontSize: 22 }}>Want to know the day it&apos;s out?</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 24px', alignItems: 'flex-start' }}>
+            <p className="head" style={{ fontSize: 22, lineHeight: '50px' }}>Want to know the day it&apos;s out?</p>
             <div style={{ flex: '1 1 420px', maxWidth: 560 }}><EmailForm list="app" id="em-app" button="Tell me first!" size="md" note={<>Just the launch news. <a className="ul" href="/privacy">Privacy policy</a>.</>} /></div>
           </div>
         </div>
