@@ -29,7 +29,7 @@ export function Player({ initial, onClose }: { initial: 'calm' | 'steady'; onClo
     <div className="scrim" onClick={(e) => { if (e.target === e.currentTarget) onClose() }}>
       <div ref={ref} role="dialog" aria-modal="true" aria-labelledby="player-title" className="modal" style={{ maxWidth: 520 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <span className="eyebrow">A free practice · 6 minutes</span>
+          <span className="eyebrow">A free practice · 7 minutes</span>
           <button type="button" className="xbtn" onClick={onClose} aria-label="Close">×</button>
         </div>
         <h2 id="player-title" className="head" style={{ fontSize: 28, lineHeight: 1.15 }}>How do you want to feel?</h2>
