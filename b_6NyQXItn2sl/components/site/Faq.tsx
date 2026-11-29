@@ -11,7 +11,7 @@ export function Faq({ items, title = 'Questions people ask me', aside }: { items
       </div>
       <div className="faq" style={{ flex: '2 1 560px' }}>
         {items.map((i, k) => (
-          <details key={i.q} open={k === 0}><summary>{i.q}</summary><p>{i.a}</p></details>
+          <details key={i.q} open={k === 0}><summary>{i.q}</summary>{i.a.split('\n\n').map((t) => <p key={t}>{t}</p>)}</details>
         ))}
       </div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
