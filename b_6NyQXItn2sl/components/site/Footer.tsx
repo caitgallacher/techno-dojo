@@ -11,7 +11,7 @@ export function Footer() {
           <div style={{ maxWidth: 320 }}>
             <Link href="/" className="mark" aria-label="Techno Dojo home"><span>TECHNO</span><b>DOJO</b></Link>
             <p className="head" style={{ fontSize: 22, marginTop: 14 }}>Go hard. Stay whole.</p>
-            <p className="quiet" style={{ marginTop: 8 }}>Made with a lot of feelings, from wherever I am this week.</p>
+            <p className="quiet" style={{ marginTop: 8 }}>For the joy of being alive on any given Tuesday.</p>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 56 }}>
             <nav aria-label="Practice" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
