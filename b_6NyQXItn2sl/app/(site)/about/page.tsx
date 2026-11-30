@@ -86,7 +86,7 @@ export default function About() {
       </section>
 
       <Two eyebrow="Where this is going" title="Next up">
-        <p>Right now it&apos;s a free library of everything I&apos;ve recorded.</p>
+        <p>Right now it&apos;s a free library of guided practices.</p>
         <p>Next: an app that makes you a new practice every day. A small inner circle is testing it right now.</p>
         <p>It&apos;s early, I&apos;m building it in the open, and I&apos;d love you to be part of it.</p>
         <p className="head" style={{ fontSize: 20 }}>Go hard. Stay whole.<br />— Cait</p>

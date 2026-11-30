@@ -57,7 +57,7 @@ export default function Home() {
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-end', gap: 16 }}>
           <div style={{ maxWidth: 640 }}>
             <h2 className="h2">The free library</h2>
-            <p className="quiet" style={{ marginTop: 14 }}>Everything I&apos;ve recorded, free. Pick whatever fits today.</p>
+            <p className="quiet" style={{ marginTop: 14 }}>A whole library of free practices. Pick whatever fits today.</p>
           </div>
           <Link className="ul" href="/library" style={{ fontWeight: 500, fontSize: 16 }}>See the whole library</Link>
         </div>
