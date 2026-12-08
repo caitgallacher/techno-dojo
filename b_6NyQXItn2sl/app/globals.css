@@ -366,3 +366,7 @@ html { background: var(--bg); }
 @media (max-width:640px){.td .td-pair{grid-template-columns:minmax(0,1fr)}.td .td-half{padding:28px 24px 22px}.td .td-plus{justify-self:center;margin:-4px 0;align-self:center}.td .td-both{padding:18px 24px 22px}}
 
 .tile .q2 { display: block; font-family: var(--f-body), system-ui, sans-serif; font-weight: 400; font-size: 20px; line-height: 1.35; letter-spacing: -0.005em; margin-top: 4px; opacity: .9; }
+
+.td .prose .prose-fig{margin:28px 0;text-align:center}
+.td .prose .prose-fig img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:14px}
+.td .prose .prose-fig figcaption{margin-top:8px;font-size:14px;color:var(--quiet, #6B6B62)}
