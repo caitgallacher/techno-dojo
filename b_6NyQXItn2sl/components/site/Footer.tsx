@@ -23,7 +23,7 @@ export function Footer() {
               <p className="tiny quiet" style={{ letterSpacing: '0.16em', fontWeight: 500 }}>ME</p>
               <Link href="/about">My story</Link>
               <Link href="/postcards">Postcards</Link>
-              <Link href="/join">Join the list</Link>
+              <Link href="/join">Get the Friday postcards</Link>
             </nav>
             <nav aria-label="Find me" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               <p className="tiny quiet" style={{ letterSpacing: '0.16em', fontWeight: 500 }}>FIND ME</p>
