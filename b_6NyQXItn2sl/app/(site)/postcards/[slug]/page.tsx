@@ -57,7 +57,14 @@ export default async function PostcardPage({ params }: { params: Promise<{ slug:
           const box = p.tryThis && (
             <div style={{ background: 'var(--goldsoft)', borderRadius: 24, padding: '22px 26px' }}>
               <p className="eyebrow" style={{ color: 'var(--quiet)' }}>Try this</p>
-              <p className="head" style={{ marginTop: 8, fontSize: 21, lineHeight: 1.35, fontWeight: 500 }}>{p.tryThis}</p>
+              <div className="head" style={{ marginTop: 8, display: 'grid', gap: 12, fontSize: 21, lineHeight: 1.35, fontWeight: 500 }}>
+                {p.tryThis.split(/\n+/).map((l, k) => {
+                  const step = l.match(/^(\d+\.) (.*)$/)
+                  return step
+                    ? <p key={k} style={{ margin: 0, display: 'flex', gap: 10 }}><span style={{ flex: '0 0 1em' }}>{step[1]}</span><span>{step[2]}</span></p>
+                    : <p key={k} style={{ margin: 0 }}>{l}</p>
+                })}
+              </div>
             </div>
           )
           return <><Prose text={before.trim()} />{box}{after && <Prose text={after.trim()} />}</>
